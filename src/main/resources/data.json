@@ -1,0 +1,96 @@
+[
+  {
+    "name": "Samsung Galaxy S24",
+    "description": "Smartphone flagship com IA integrada",
+    "price": 5999.99,
+    "size": "147 x 70.6 x 7.6 mm",
+    "weight": 167.0,
+    "color": "Preto",
+    "imageUrl": "https://example.com/galaxy-s24.jpg",
+    "rating": 4.7,
+    "specifications": {
+      "brand": "Samsung",
+      "model": "Galaxy S24",
+      "os": "Android 14",
+      "battery": "4000 mAh",
+      "camera": "50 MP",
+      "memory": "8 GB",
+      "storage": "256 GB"
+    }
+  },
+  {
+    "name": "iPhone 15 Pro",
+    "description": "Smartphone Apple com chip A17 Pro",
+    "price": 8999.99,
+    "size": "146.6 x 70.6 x 8.25 mm",
+    "weight": 187.0,
+    "color": "Titânio Natural",
+    "imageUrl": "https://example.com/iphone-15-pro.jpg",
+    "rating": 4.8,
+    "specifications": {
+      "brand": "Apple",
+      "model": "iPhone 15 Pro",
+      "os": "iOS 17",
+      "battery": "3274 mAh",
+      "camera": "48 MP",
+      "memory": "8 GB",
+      "storage": "512 GB"
+    }
+  },
+  {
+    "name": "MacBook Air M3",
+    "description": "Notebook ultrafino com chip Apple M3",
+    "price": 12499.99,
+    "size": "304.1 x 215 x 11.3 mm",
+    "weight": 1240.0,
+    "color": "Cinza Espacial",
+    "imageUrl": "https://example.com/macbook-air-m3.jpg",
+    "rating": 4.9,
+    "specifications": {
+      "brand": "Apple",
+      "model": "MacBook Air M3",
+      "os": "macOS Sonoma",
+      "processor": "Apple M3",
+      "memory": "16 GB",
+      "storage": "512 GB",
+      "screenSize": "15.3 polegadas"
+    }
+  },
+  {
+    "name": "Sony WH-1000XM5",
+    "description": "Headphone over-ear com cancelamento de ruído",
+    "price": 2299.99,
+    "size": "Único",
+    "weight": 250.0,
+    "color": "Prata",
+    "imageUrl": "https://example.com/sony-wh1000xm5.jpg",
+    "rating": 4.6,
+    "specifications": {
+      "brand": "Sony",
+      "model": "WH-1000XM5",
+      "battery": "30 horas",
+      "connectivity": "Bluetooth 5.3",
+      "noiseCancelling": true,
+      "driver": "30 mm"
+    }
+  },
+  {
+    "name": "Samsung Smart TV 55\" QLED",
+    "description": "TV 4K QLED com Tizen OS",
+    "price": 3799.99,
+    "size": "1232.4 x 707.2 x 25.7 mm",
+    "weight": 14200.0,
+    "color": "Preto",
+    "imageUrl": "https://example.com/samsung-tv-55.jpg",
+    "rating": 4.5,
+    "specifications": {
+      "brand": "Samsung",
+      "model": "QN55Q80C",
+      "screenSize": "55 polegadas",
+      "resolution": "4K UHD",
+      "refreshRate": "120 Hz",
+      "smartTv": true,
+      "os": "Tizen"
+    }
+  }
+]
